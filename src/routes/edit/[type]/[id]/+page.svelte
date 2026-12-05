@@ -37,9 +37,9 @@
 		<div>
 			<div>Deletion cannot be undone!</div>
 			<div>
-				<small class="muted"
-					>There will be no "are you sure", no undo, no safety net. Once that button is clicked, it's gone.</small
-				>
+				<small class="muted">
+					There will be no "are you sure", no undo, no safety net. Once that button is clicked, it's gone.
+				</small>
 			</div>
 		</div>
 		<div>
