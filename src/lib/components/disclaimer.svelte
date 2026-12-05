@@ -12,9 +12,9 @@
 	<div class="disclaimer">
 		<h4>Stonky keeps track of your Dynatrace stock packages</h4>
 		<div>
-			Stonky stores all data on the device (LocalStorage and IndexedDB), so no account is needed and <b
-				>your data never leaves the device</b
-			>. However, that also means there is no way to syncronize your data across devices.
+			Stonky stores all data on the device (LocalStorage and IndexedDB), so no account is needed an
+			<b>your data never leaves the device</b>. However, that also means there is no way to syncronize your data across
+			devices.
 		</div>
 		<div>It fetches the current market prices from the unofficial YFinance API, which may be flaky.</div>
 		<div>
